@@ -2,6 +2,11 @@
 
 - [Home](Home)
 
+### Assignments
+- [Assignment #2](assignement-2)
+- [Assignment #3](assignement-3)
+- [Assignment #6](assignement-6)
+
 ### Getting Started
 - [What is it](What-is-it)
 - [What's included](Whats-included)
