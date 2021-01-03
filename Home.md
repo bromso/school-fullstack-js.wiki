@@ -4,9 +4,9 @@
 
 ### Assignments
 
-- [Assignment #2](Assignment-%232)
-- [Assignment #3](Assignment-%233)
-- [Assignment #6](Assignment-%236)
+- [Assignment #2](Assignment-2)
+- [Assignment #3](Assignment-3)
+- [Assignment #6](Assignment-6)
 
 ### Getting Started
 - [What is it](What-is-it)
