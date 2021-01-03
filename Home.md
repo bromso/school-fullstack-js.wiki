@@ -3,9 +3,10 @@
 - [Home](Home)
 
 ### Assignments
-- [Assignment #2](assignement-2)
-- [Assignment #3](assignement-3)
-- [Assignment #6](assignement-6)
+
+- [Assignment #2](Assignment-%232)
+- [Assignment #3](Assignment-%233)
+- [Assignment #6](Assignment-%236)
 
 ### Getting Started
 - [What is it](What-is-it)
