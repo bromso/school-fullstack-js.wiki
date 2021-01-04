@@ -1,4 +1,4 @@
-Tip: It is recommended to build on previous assignments.
+*Tip: It is recommended to build on previous assignments.*
 
 ### For grade Pass
 
