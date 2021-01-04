@@ -30,4 +30,4 @@
 
 ### Commit & Contributing
 - [Changelog](https://github.com/bromso/school-frontend/blob/master/CHANGELOG.md)
-- [Contributing](https://github.com/bromso/school-frontend/blob/main/CONTRIBUTING.md)
+- [Contributing](https://github.com/bromso/school-frontend/blob/master/CONTRIBUTING.md)
