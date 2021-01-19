@@ -23,9 +23,9 @@ https://www.riksdagen.se/sv/dokument-lagar/dokument/svensk-forfattssamling/perso
 
 #### 5. Upload the changes to github
 
-For the grade Pass with Distinction:
+### For the grade Pass with Distinction
 
-### Verbal Presentation
+#### Verbal Presentation
 The student makes an oral presentation of his project and argues well for his
 technical solution. (including design pattern & architecture and advantages / disadvantages around the scalability of
 the application).
